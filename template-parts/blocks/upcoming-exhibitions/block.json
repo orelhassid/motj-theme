@@ -1,0 +1,22 @@
+{
+  "name": "ya/upcoming-exhibitions",
+  "title": "Upcoming Exhibitions Block",
+  "description": "A custom upcoming events block that displays upcoming events using ACF fields.",
+  "category": "motj-blocks",
+  "icon": "calendar-alt",
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "_is_preview": true
+      }
+    }
+  },
+  "supports": {
+    "anchor": true
+  }
+}

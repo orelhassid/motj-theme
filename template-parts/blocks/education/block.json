@@ -1,0 +1,22 @@
+{
+  "name": "ya/education",
+  "title": "Education Block",
+  "description": "A custom education block that displays educational content using ACF fields.",
+  "category": "motj-blocks",
+  "icon": "book-alt",
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "_is_preview": true
+      }
+    }
+  },
+  "supports": {
+    "anchor": true
+  }
+}

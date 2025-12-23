@@ -1,0 +1,26 @@
+{
+    "name": "ya/our-programs",
+    "title": "Our programs",
+    "description": "Display",
+    "category": "formatting",
+    "icon": "calendar",
+    "keywords": ["events", "upcoming", "slider"],
+    "acf": {
+        "mode": "preview",
+        "renderTemplate": "render.php"
+    },
+    "example": {
+        "attributes": {
+            "mode": "preview",
+            "data": {
+                "_is_preview": true
+            }
+        }
+    },
+    "supports": {
+        "align": true,
+        "anchor": true,
+        "mode": true
+    }
+}
+

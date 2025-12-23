@@ -1,0 +1,23 @@
+{
+  "name": "ya/architecture",
+  "title": "Architecture Block",
+  "description": "A custom tours block that displays tour information using ACF fields.",
+  "category": "motj-blocks",
+  "icon": "location",
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "validate": false,
+      "data": {
+        "_is_preview": true
+      }
+    }
+  },
+  "supports": {
+    "anchor": true
+  }
+}

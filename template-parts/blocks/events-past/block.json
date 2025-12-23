@@ -1,0 +1,22 @@
+{
+  "name": "ya/past-events",
+  "title": "Past Events",
+  "description": "A custom events block that displays past events using ACF fields.",
+  "category": "motj-blocks",
+  "icon": "calendar-alt",
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "_is_preview": true
+      }
+    }
+  },
+  "supports": {
+    "anchor": true
+  }
+}

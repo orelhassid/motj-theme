@@ -1,0 +1,94 @@
+{
+  "key": "group_blocks_current-exhibitions",
+  "title": "Current Exhibitions",
+  "fields": [
+    {
+      "key": "field_a1b2c3d4f0",
+      "label": "Section Title",
+      "name": "section_title",
+      "type": "text",
+      "maxlength": 1000
+    },
+    {
+      "key": "field_b2c3d4e5f1",
+      "label": "Background Image",
+      "name": "background_image",
+      "type": "image",
+      "return_format": "id",
+      "preview_size": "medium",
+      "library": "all"
+    },
+    {
+      "key": "field_c3d4e5f6a2",
+      "label": "Type",
+      "name": "color_theme",
+      "type": "select",
+      "choices": {
+        "exhibitions-one": "Current Exhibitions 1",
+        "exhibitions-one-flip": "Current Exhibitions 1 Flip",
+        "exhibitions-two": "Current Exhibitions 2",
+        "exhibitions-two-flip": "Current Exhibitions 2 Flip"
+      },
+      "return_format": "value",
+      "ui": 1
+    },
+    {
+      "key": "field_d4e5f6a7b3",
+      "label": "First Box",
+      "name": "first_box",
+      "type": "group",
+      "layout": "block",
+      "sub_fields": [
+        {
+          "key": "field_e5f6a7b8c4",
+          "label": "Title",
+          "name": "title",
+          "type": "text",
+          "maxlength": 1000
+        },
+        {
+          "key": "field_f6a7b8c9d5",
+          "label": "Description",
+          "name": "description",
+          "type": "textarea",
+          "rows": 2,
+          "maxlength": 10000
+        },
+        {
+          "key": "field_a7b8c9d0e6",
+          "label": "Link",
+          "name": "link",
+          "type": "link",
+          "return_format": "array"
+        }
+      ]
+    },
+    {
+      "key": "field_b8c9d0e1f7",
+      "label": "Second Box Title",
+      "name": "second_title",
+      "type": "textarea",
+      "instructions": "Use two lines for different colors",
+      "rows": 4,
+      "new_lines": "br",
+      "maxlength": 10000
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "block",
+        "operator": "==",
+        "value": "ya/current-exhibitions"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "active": true,
+  "description": "",
+  "show_in_rest": 0
+}

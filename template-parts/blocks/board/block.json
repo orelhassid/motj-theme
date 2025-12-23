@@ -1,0 +1,22 @@
+{
+  "name": "ya/board",
+  "title": "Board Members Block",
+  "description": "A custom block that displays team content using ACF fields.",
+  "category": "motj-blocks",
+  "icon": "book-alt",
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "_is_preview": true
+      }
+    }
+  },
+  "supports": {
+    "anchor": true
+  }
+}

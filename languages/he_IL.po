@@ -1,0 +1,398 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: MOTJ Website Theme 2025\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-07-29 12:55+0000\n"
+"PO-Revision-Date: 2025-11-18 15:22+0000\n"
+"Last-Translator: \n"
+"Language-Team: Hebrew\n"
+"Language: he_IL\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.0; wp-6.8.3; php-8.2.4\n"
+"X-Domain: motj"
+
+#: search.php:42
+#, php-format
+msgid "%s Results: %s"
+msgstr "מצאנו %s תוצאות בשבילך"
+
+#: template-parts/blocks/education/render.php:81
+#: js/template-parts/blocks/education/render.php:81
+msgid "All Education Programs"
+msgstr ""
+
+#: template-parts/blocks/events/render.php:107
+#: js/template-parts/blocks/events/render.php:107
+msgid "All Events"
+msgstr "לכל האירועים"
+
+#: template-parts/blocks/exhibitions/render.php:86
+#: js/template-parts/blocks/exhibitions/render.php:86
+msgid "All Exhibitions"
+msgstr "לכל התערוכות"
+
+#: template-parts/blocks/tours/render.php:72
+#: js/template-parts/blocks/tours/render.php:72
+msgid "All Tours"
+msgstr "לכל הסיורים"
+
+#: template-parts/blocks/venues/render.php:103
+#: js/template-parts/blocks/venues/render.php:103
+msgid "All Venues"
+msgstr "לכל החללים"
+
+#: 404.php:34
+msgid "Back to home"
+msgstr "חזרה לדף הבית"
+
+#: template-parts/layout/single-headers.php:21
+#: template-parts/layout/single-headers.php:31
+#: template-parts/components/component-event-item.php:42
+#: template-parts/components/component-single-additional.php:48
+#: template-parts/components/component-single-additional.php:59
+#: js/template-parts/layout/single-headers.php:24
+#: js/template-parts/components/component-single-additional.php:46
+#: template-parts/blocks/events/render.php:80
+#: js/template-parts/blocks/events/render.php:80
+msgid "Book Now"
+msgstr "להזמנת כרטיסים"
+
+#: template-parts/layout/header-content.php:43
+#: template-parts/layout/header-content.php:62
+#: js/template-parts/layout/header-content.php:43
+#: js/template-parts/layout/header-content.php:62
+msgid "Change Language"
+msgstr "שינוי שפה"
+
+#: template-parts/layout/header-content.php:78
+#: js/template-parts/layout/header-content.php:78
+msgid "Close Menu"
+msgstr "סגירת תפריט"
+
+#: template-parts/components/marketing-popup.php:3
+#: template-parts/components/marketing-popup.php:100
+#: js/template-parts/components/marketing-popup.php:3
+#: js/template-parts/components/marketing-popup.php:99
+#: template-parts/components/popups/popup-venue.php:4
+#: template-parts/components/popups/popup-thankyou.php:3
+#: template-parts/components/popups/popup-newsletter.php:3
+#: template-parts/components/popups/popup-video.php:3
+#: template-parts/components/popups/popup-groups.php:3
+#: js/template-parts/components/popups/popup-venue.php:4
+#: js/template-parts/components/popups/popup-thankyou.php:3
+msgid "Close popup"
+msgstr "סגירת פופאפ"
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Background"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Foreground"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Secondary"
+msgstr ""
+
+#: theme.json:1
+msgctxt "Color name"
+msgid "Tertiary"
+msgstr ""
+
+#: page-single.php:37 template-parts/content-inner.php:35
+#: template-parts/content-event.php:34 template-parts/content-education.php:49
+#: js/template-parts/content-inner.php:34
+#: template-parts/layout/single-headers.php:26
+#: template-parts/components/component-single-additional.php:54
+#: js/template-parts/layout/single-headers.php:29
+#: js/template-parts/components/component-single-additional.php:52
+#: template-parts/blocks/tours/render.php:61
+#: template-parts/blocks/current-exhibitions/render.php:64
+#: template-parts/blocks/two-boxs/render.php:90
+#: js/template-parts/blocks/tours/render.php:61
+#: js/template-parts/blocks/current-exhibitions/render.php:64
+#: js/template-parts/blocks/two-boxs/render.php:90
+msgid "Coming soon"
+msgstr "בקרוב"
+
+#: template-parts/layout/page-headers.php:17
+#: template-parts/layout/single-headers.php:15
+#: template-parts/components/component-single-additional.php:40
+#: js/template-parts/layout/page-headers.php:17
+#: js/template-parts/layout/single-headers.php:18
+#: js/template-parts/components/component-single-additional.php:38
+msgid "Contact Us"
+msgstr "צרו קשר"
+
+#: template-parts/layout/header-content.php:115
+#: js/template-parts/layout/header-content.php:115
+msgid "Donate"
+msgstr "תרומות"
+
+#: template-parts/blocks/about-support/render.php:59
+#: template-parts/blocks/about-support/render.php:67
+#: js/template-parts/blocks/about-support/render.php:59
+#: js/template-parts/blocks/about-support/render.php:67
+msgid "Donate Today"
+msgstr "תרמו לנו היום"
+
+#: template-parts/blocks/school-lobby/render.php:70
+msgid "Download PDF"
+msgstr "קובץ PDF"
+
+#: template-parts/components/marketing-popup.php:46
+msgid "Email*"
+msgstr "כתובת מייל*"
+
+#: search.php:54
+msgid "Events"
+msgstr "אירועים"
+
+#: search.php:51
+msgid "Exhibitions"
+msgstr "תערוכות"
+
+#: page-visit.php:48
+msgid "Facebook"
+msgstr "פייסבוק"
+
+#: footer.php:40 footer.php:41 footer.php:44 footer.php:45
+#: template-parts/layout/header-content.php:103
+#: template-parts/layout/header-content.php:104
+#: template-parts/layout/header-content.php:107
+#: template-parts/layout/header-content.php:108
+#: js/template-parts/layout/header-content.php:103
+#: js/template-parts/layout/header-content.php:104
+#: js/template-parts/layout/header-content.php:107
+#: js/template-parts/layout/header-content.php:108
+msgid "Facebook Link"
+msgstr "קישור לעמוד פייסבוק"
+
+#: functions.php:135
+msgid "Field include numbers"
+msgstr "שדה מכיל מספרים"
+
+#: template-parts/components/marketing-popup.php:1
+#: js/template-parts/components/marketing-popup.php:1
+msgid "Global Popup"
+msgstr ""
+
+#: template-parts/components/component-single-additional.php:17
+#: js/template-parts/components/component-single-additional.php:15
+msgid "Good to Know"
+msgstr "מידע למבקרים"
+
+#: template-parts/components/popups/popup-newsletter.php:1
+#: template-parts/components/popups/popup-groups.php:1
+msgid "Groups Contacts Popup"
+msgstr "טופס קבוצות"
+
+#. Name of the template
+#: page-home.php:2 template-parts/components/popups/popup-venue.php:34
+#: template-parts/components/popups/popup-thankyou.php:17
+#: template-parts/components/popups/popup-newsletter.php:36
+#: template-parts/components/popups/popup-groups.php:41
+#: js/template-parts/components/popups/popup-thankyou.php:17
+msgid "Homepage"
+msgstr "דף הבית"
+
+#: template-parts/components/marketing-popup.php:80
+msgid ""
+"I agree to receive communications about the activities of the Museum of "
+"Tolerance Jerusalem, including updates, information, marketing or other "
+"offers, etc., via all communication means I have or shall provide, including "
+"email, phone, SMS, etc."
+msgstr ""
+"ני מאשר/ת קבלת מידע אודות פעילות מוזיאון הסובלנות ירושלים – לרבות עדכונים, "
+"הצעות, דיוור, וכיו\"ב באמצעות אמצעי התקשורת השונים שמסרתי, לרבות דוא\"ל, "
+"טלפון, SMS, וכיו\"ב."
+
+#: page-visit.php:52
+msgid "Instagram"
+msgstr "אינסטגרם"
+
+#: template-parts/components/marketing-popup.php:86
+msgid "Join now"
+msgstr ""
+
+#: search-form.php:3
+msgctxt "label"
+msgid "Search"
+msgstr "חיפוש"
+
+#: template-parts/components/marketing-popup.php:32
+msgid "Last Name*"
+msgstr "שם משפחה*"
+
+#: template-parts/blocks/venues/render.php:70
+#: template-parts/blocks/venues/render.php:89
+#: template-parts/blocks/support/render.php:55
+#: template-parts/blocks/support/render.php:67
+#: js/template-parts/blocks/venues/render.php:70
+#: js/template-parts/blocks/venues/render.php:89
+#: js/template-parts/blocks/support/render.php:55
+#: js/template-parts/blocks/support/render.php:67
+msgid "Learn More"
+msgstr "קרא עוד"
+
+#: template-parts/blocks/events-inner/render.php:82
+#: template-parts/blocks/events-inner/render.php:83
+#: template-parts/blocks/events-inner/render.php:87
+msgid "Load more"
+msgstr "טען עוד"
+
+#: template-parts/blocks/events-inner/render.php:84
+msgid "Loading..."
+msgstr "בטעינה...."
+
+#: template-parts/layout/header-content.php:85
+#: js/template-parts/layout/header-content.php:85
+msgid "Main Navigation"
+msgstr "תפריט ראשי"
+
+#: template-parts/components/marketing-popup.php:98
+#: js/template-parts/components/marketing-popup.php:97
+msgid "Marketing Popup"
+msgstr "פופאפ שיווק"
+
+#. Description of the theme
+msgid "Modern WordPress theme with ACF blocks and Tailwind CSS"
+msgstr ""
+
+#: inc/acf-blocks.php:23 js/inc/acf-blocks.php:23
+msgid "MOTJ Blocks"
+msgstr ""
+
+#. Name of the theme
+msgid "MOTJ Website Theme 2025"
+msgstr ""
+
+#: template-parts/components/marketing-popup.php:21
+msgid "Name*"
+msgstr "שם*"
+
+#: template-parts/components/component-single-testimonials.php:55
+#: js/template-parts/components/component-single-testimonials.php:51
+#: template-parts/blocks/board/render.php:62
+#: template-parts/blocks/team/render.php:88
+#: template-parts/blocks/events/render.php:96
+#: js/template-parts/blocks/events/render.php:96
+msgid "Next"
+msgstr "הבא"
+
+#: search.php:72 search.php:86 search.php:100 search.php:114
+msgid "No results found."
+msgstr "לא נמצאו תוצאות"
+
+#: template-parts/blocks/events-inner/render.php:92
+msgid "No upcoming events scheduled."
+msgstr "אין אירועים קרובים."
+
+#: template-parts/layout/header-content.php:27
+#: js/template-parts/layout/header-content.php:27
+msgid "Open Menu"
+msgstr "לפתוח תפריט"
+
+#: template-parts/layout/header-content.php:34
+#: template-parts/layout/header-content.php:72
+#: js/template-parts/layout/header-content.php:34
+#: js/template-parts/layout/header-content.php:72
+msgid "Open Search"
+msgstr "לפתוח חיפוש"
+
+#: search.php:48
+msgid "Pages"
+msgstr "עמודים"
+
+#: template-parts/components/marketing-popup.php:59
+msgid "Phone Number*"
+msgstr "מספר טלפון*"
+
+#: search-form.php:6
+msgctxt "placeholder"
+msgid "Search &hellip;"
+msgstr "חיפוש  &hellip;"
+
+#. Name of the template
+#: page-visit.php:2
+msgid "Plan Your Visit"
+msgstr ""
+
+#: template-parts/components/component-single-testimonials.php:49
+#: js/template-parts/components/component-single-testimonials.php:45
+#: template-parts/blocks/board/render.php:56
+#: template-parts/blocks/team/render.php:82
+#: template-parts/blocks/events/render.php:90
+#: js/template-parts/blocks/events/render.php:90
+msgid "Previous"
+msgstr "קודם"
+
+#: template-parts/components/component-global-newsletter.php:27
+#: template-parts/components/component-global-newsletter.php:28
+#: js/template-parts/components/component-global-newsletter.php:27
+#: js/template-parts/components/component-global-newsletter.php:28
+#: template-parts/blocks/register/render.php:50
+#: js/template-parts/blocks/register/render.php:50
+msgid "Sign Up"
+msgstr "הרשמה"
+
+#. Name of the template
+#: page-single.php:2
+msgid "Single Content"
+msgstr ""
+
+#: header.php:32
+msgid "Skip to content"
+msgstr "לדלג לתוכן"
+
+#: search-form.php:12
+msgctxt "submit button"
+msgid "Search"
+msgstr "חיפוש"
+
+#: template-parts/components/popups/popup-thankyou.php:1
+#: js/template-parts/components/popups/popup-thankyou.php:1
+msgid "Thank You Popup"
+msgstr "פופאפ תודה"
+
+#: template-parts/layout/header-content.php:124
+#: template-parts/layout/header-content.php:136
+#: js/template-parts/layout/header-content.php:124
+#: js/template-parts/layout/header-content.php:136
+msgid "Tickets"
+msgstr "כרטיסים"
+
+#: search.php:57
+msgid "Tours"
+msgstr "טיולים"
+
+#: template-parts/components/popups/popup-venue.php:2
+#: template-parts/components/popups/popup-video.php:1
+#: js/template-parts/components/popups/popup-venue.php:2
+msgid "Venues Contacts Popup"
+msgstr "פופאפ חללים"
+
+#: template-parts/components/component-event-item.php:42
+#: template-parts/components/component-global-events.php:49
+#: template-parts/components/component-search-item.php:38
+#: js/template-parts/components/component-global-events.php:49
+#: template-parts/blocks/our-programs/render.php:42
+msgid "View Details"
+msgstr "קראו עוד"
+
+#. Author of the theme
+msgid "Your Name"
+msgstr "שם"

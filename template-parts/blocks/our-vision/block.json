@@ -1,0 +1,22 @@
+{
+  "name": "ya/our-vision",
+  "title": "Our Vision",
+  "description": "A custom block that displays our vision with 3 content items, each having a title and description.",
+  "category": "motj-blocks",
+  "icon": "visibility",
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "_is_preview": true
+      }
+    }
+  },
+  "supports": {
+    "anchor": true
+  }
+}

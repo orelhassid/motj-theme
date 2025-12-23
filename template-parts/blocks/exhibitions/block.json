@@ -1,0 +1,22 @@
+{
+  "name": "ya/exhibitions",
+  "title": "Exhibitions Block",
+  "description": "A custom exhibitions block that displays featured exhibitions using ACF fields.",
+  "category": "motj-blocks",
+  "icon": "format-gallery",
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "render.php"
+  },
+  "example": {
+    "attributes": {
+      "mode": "preview",
+      "data": {
+        "_is_preview": true
+      }
+    }
+  },
+  "supports": {
+    "anchor": true
+  }
+}
